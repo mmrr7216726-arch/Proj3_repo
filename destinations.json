@@ -1,0 +1,183 @@
+[
+  {
+    "name": "Paris",
+    "country": "France",
+    "description": "Romantic city famous for art museums, iconic landmarks like the Eiffel Tower, charming cafes, and elegant river walks along the Seine.",
+    "category": "Culture"
+  },
+  {
+    "name": "Bali",
+    "country": "Indonesia",
+    "description": "Tropical paradise with pristine beaches, lush rice terraces, vibrant temples, and a relaxed island culture perfect for unwinding.",
+    "category": "Beach"
+  },
+  {
+    "name": "Yellowstone",
+    "country": "USA",
+    "description": "Iconic national park with erupting geysers, roaming wildlife like bison and wolves, and dramatic natural landscapes for hiking.",
+    "category": "Nature"
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "description": "Bustling metropolis blending futuristic technology with ancient temples, incredible street food, and electric nightlife in neon-lit districts.",
+    "category": "City"
+  },
+  {
+    "name": "Maldives",
+    "country": "Maldives",
+    "description": "Luxurious overwater bungalows surrounded by turquoise lagoons, coral reefs, and world-class snorkeling in a secluded tropical setting.",
+    "category": "Beach"
+  },
+  {
+    "name": "Machu Picchu",
+    "country": "Peru",
+    "description": "Ancient Incan ruins perched high in the Andes mountains, offering breathtaking hikes, mysterious history, and adventurous trekking routes.",
+    "category": "Adventure"
+  },
+  {
+    "name": "Santorini",
+    "country": "Greece",
+    "description": "Whitewashed cliffside villages overlooking the Aegean Sea, famous for stunning sunsets, romantic getaways, and volcanic beaches.",
+    "category": "Beach"
+  },
+  {
+    "name": "New York City",
+    "country": "USA",
+    "description": "Fast-paced urban hub known for skyscrapers, Broadway shows, diverse cuisine, world-class museums, and nonstop nightlife.",
+    "category": "City"
+  },
+  {
+    "name": "Kyoto",
+    "country": "Japan",
+    "description": "Historic city filled with serene Zen gardens, ancient wooden temples, traditional tea ceremonies, and peaceful bamboo forests.",
+    "category": "Culture"
+  },
+  {
+    "name": "Queenstown",
+    "country": "New Zealand",
+    "description": "Adrenaline capital surrounded by dramatic mountains and lakes, offering bungee jumping, skydiving, hiking, and extreme adventure sports.",
+    "category": "Adventure"
+  },
+  {
+    "name": "Marrakech",
+    "country": "Morocco",
+    "description": "Vibrant desert city with bustling souks, ornate palaces, spicy street food, and colorful markets full of rich cultural history.",
+    "category": "Culture"
+  },
+  {
+    "name": "Amazon Rainforest",
+    "country": "Brazil",
+    "description": "Vast untamed jungle teeming with exotic wildlife, dense biodiversity, river cruises, and immersive nature exploration.",
+    "category": "Nature"
+  },
+  {
+    "name": "Ibiza",
+    "country": "Spain",
+    "description": "Party island famous for world-renowned nightclubs, beach parties, electronic music festivals, and vibrant nightlife scenes.",
+    "category": "Nightlife"
+  },
+  {
+    "name": "Swiss Alps",
+    "country": "Switzerland",
+    "description": "Majestic snow-capped mountains offering world-class skiing, scenic cable car rides, cozy alpine villages, and epic hiking trails.",
+    "category": "Nature"
+  },
+  {
+    "name": "Rome",
+    "country": "Italy",
+    "description": "Ancient historic capital packed with Roman ruins, world-famous art, delicious authentic cuisine, and timeless architectural wonders.",
+    "category": "Culture"
+  },
+  {
+    "name": "Phuket",
+    "country": "Thailand",
+    "description": "Popular island getaway with palm-fringed beaches, lively beach bars, water sports, and a mix of relaxation and nightlife.",
+    "category": "Beach"
+  },
+  {
+    "name": "Reykjavik",
+    "country": "Iceland",
+    "description": "Otherworldly landscape of glaciers, geysers, hot springs, and the mesmerizing northern lights under dramatic Arctic skies.",
+    "category": "Nature"
+  },
+  {
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "description": "Ultra-modern desert city known for towering skyscrapers, luxury shopping, extravagant nightlife, and futuristic architecture.",
+    "category": "City"
+  },
+  {
+    "name": "Cape Town",
+    "country": "South Africa",
+    "description": "Coastal city framed by dramatic Table Mountain, offering wine country day trips, penguin colonies, and stunning ocean drives.",
+    "category": "Nature"
+  },
+  {
+    "name": "Barcelona",
+    "country": "Spain",
+    "description": "Sun-soaked Mediterranean city famous for surreal Gaudi architecture, lively tapas bars, beachfront promenades, and buzzing nightlife.",
+    "category": "City"
+  },
+  {
+    "name": "Serengeti National Park",
+    "country": "Tanzania",
+    "description": "Sweeping savanna famous for the Great Migration, safari game drives, and up-close encounters with lions, elephants, and giraffes.",
+    "category": "Wildlife"
+  },
+  {
+    "name": "Prague",
+    "country": "Czech Republic",
+    "description": "Fairy-tale old town with medieval castles, cobblestone streets, gothic cathedrals, and a rich history of art and architecture.",
+    "category": "Culture"
+  },
+  {
+    "name": "Bora Bora",
+    "country": "French Polynesia",
+    "description": "Dreamy South Pacific island with crystal-clear lagoons, overwater villas, coral gardens, and unmatched honeymoon romance.",
+    "category": "Beach"
+  },
+  {
+    "name": "Banff National Park",
+    "country": "Canada",
+    "description": "Turquoise glacial lakes surrounded by towering Rocky Mountain peaks, ideal for hiking, canoeing, and wildlife spotting.",
+    "category": "Nature"
+  },
+  {
+    "name": "Chiang Mai",
+    "country": "Thailand",
+    "description": "Laid-back mountain city known for ancient Buddhist temples, elephant sanctuaries, lantern festivals, and vibrant night markets.",
+    "category": "Culture"
+  },
+  {
+    "name": "Patagonia",
+    "country": "Argentina",
+    "description": "Remote wilderness of jagged peaks, glaciers, and windswept plains, beloved by serious trekkers and mountaineering adventurers.",
+    "category": "Adventure"
+  },
+  {
+    "name": "Berlin",
+    "country": "Germany",
+    "description": "Edgy capital known for underground techno clubs, layered Cold War history, street art, and an unapologetically creative energy.",
+    "category": "Nightlife"
+  },
+  {
+    "name": "Hoi An",
+    "country": "Vietnam",
+    "description": "Charming lantern-lit riverside town famous for tailor shops, incredible street food, and a beautifully preserved ancient quarter.",
+    "category": "Food"
+  },
+  {
+    "name": "Zanzibar",
+    "country": "Tanzania",
+    "description": "Spice island with powder-white beaches, turquoise waters, historic Stone Town alleys, and relaxed barefoot island living.",
+    "category": "Beach"
+  },
+  {
+    "name": "Petra",
+    "country": "Jordan",
+    "description": "Legendary rose-colored city carved into desert cliffs, reached through a dramatic canyon, steeped in ancient Nabatean history.",
+    "category": "History"
+  }
+
+]
